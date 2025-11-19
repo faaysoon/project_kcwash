@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penilaian Pelanggan - Kinclong Wash</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f6f6f6;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #0078aa;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    .review-section {
+      max-width: 600px;
+      margin: 3rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .review-section h2 {
+      text-align: center;
+      color: #0078aa;
+      margin-bottom: 1rem;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-top: 1rem;
+      font-weight: 600;
+    }
+
+    input, textarea, select {
+      margin-top: 0.5rem;
+      padding: 0.7rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: #0078aa;
+      outline: none;
+      box-shadow: 0 0 4px rgba(0,120,170,0.4);
+    }
+
+    textarea {
+      resize: none;
+      height: 120px;
+    }
+
+    button {
+      margin-top: 1.5rem;
+      background-color: #0078aa;
+      color: white;
+      padding: 0.8rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #005f87;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      padding: 1rem;
+      background-color: #0078aa;
+      color: white;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Kinclong Wash</h1>
+    <p>Beri Kami Penilaian dan Masukan</p>
+  </header>
+
+  <section class="review-section">
+    <h2>Formulir Penilaian</h2>
+    <form action="#" method="post">
+      <label for="nama">Nama Anda:</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+
+      <label for="rating">Penilaian:</label>
+      <select id="rating" name="rating" required>
+        <option value="">-- Pilih Nilai --</option>
+        <option value="5">⭐⭐⭐⭐⭐ - Sangat Puas</option>
+        <option value="4">⭐⭐⭐⭐ - Puas</option>
+        <option value="3">⭐⭐⭐ - Cukup</option>
+        <option value="2">⭐⭐ - Kurang</option>
+        <option value="1">⭐ - Tidak Puas</option>
+      </select>
+
+      <label for="pesan">Pesan / Saran:</label>
+      <textarea id="pesan" name="pesan" placeholder="Tulis pengalaman Anda di sini..." required></textarea>
+
+      <button type="submit">Kirim Penilaian</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 Kinclong Wash | Semua Hak Dilindungi
+  </footer>
+
+</body>
+</html>
